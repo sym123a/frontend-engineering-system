@@ -1,11 +1,11 @@
 {
-    "extends": "@frontend-engineering-system/ts-config/react-app.json",
-    "compilerOptions": {
-        "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
-        "types": ["vite/client"],
-        "paths": {
-            "@/*": ["./src/*"]
-        }
-    },
-    "include": ["src"]
+  "extends": "@frontend-engineering-system/ts-config/react-app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "types": ["vite/client"],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
 }

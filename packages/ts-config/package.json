@@ -1,10 +1,10 @@
 {
-    "name": "@frontend-engineering-system/ts-config",
-    "version": "0.0.0",
-    "private": true,
-    "exports": {
-        "./base.json": "./base.json",
-        "./node.json": "./node.json",
-        "./react-app.json": "./react-app.json"
-    }
+  "name": "@frontend-engineering-system/ts-config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./base.json": "./base.json",
+    "./node.json": "./node.json",
+    "./react-app.json": "./react-app.json"
+  }
 }
