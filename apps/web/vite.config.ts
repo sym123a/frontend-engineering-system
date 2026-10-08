@@ -11,7 +11,3 @@ export default defineConfig({
     },
   },
 });
-
-console.log(import.meta.url);
-console.log(new URL("./src", import.meta.url));
-console.log(fileURLToPath(new URL("./src", import.meta.url)));
