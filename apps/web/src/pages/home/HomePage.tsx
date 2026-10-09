@@ -3,8 +3,8 @@ import { env } from "@/shared/config";
 
 export function HomePage() {
   return (
-    <main>
-      <PageTitle title="frontend-engineering-system" subtitle="工程管理实战" />
+    <main className="home-page">
+      <PageTitle title="首页" subtitle="工程管理实战" />
       <p>Path alias is working.</p>
       <dl>
         <dt>环境变量信息</dt>
