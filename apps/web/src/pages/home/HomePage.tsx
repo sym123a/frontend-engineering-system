@@ -6,7 +6,7 @@ export function HomePage() {
     <main className="home-page">
       <PageTitle title="首页" subtitle="工程管理实战" />
       <p>Path alias is working.</p>
-      <dl>
+      <dl style={{ border: "5px double #f7c6c6", padding: "10px" }}>
         <dt>环境变量信息</dt>
         <dd>{env.appEnv}</dd>
         <dt>API Base URL</dt>

@@ -6,7 +6,7 @@ export function SettingsPage() {
   return (
     <main className="settings-page">
       <PageTitle title="设置页" subtitle="管理应用运行时配置" />
-      <dl>
+      <dl style={{ border: "5px double #9ce1fa", padding: "10px" }}>
         <dt>当前环境</dt>
         <dd>{env.appEnv}</dd>
         <dt>API Base URL</dt>

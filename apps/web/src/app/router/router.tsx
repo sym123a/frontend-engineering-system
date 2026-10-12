@@ -19,6 +19,13 @@ export const router = createBrowserRouter([
         Component: RequireAuth,
         children: [
           {
+            path: "users",
+            lazy: async () => {
+              const { UserListPage } = await import("@/pages/users");
+              return { Component: UserListPage };
+            },
+          },
+          {
             path: "settings",
             lazy: async () => {
               const { SettingsPage } = await import("@/pages/settings");
