@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ReactNode } from "react";
+import { ThemeProvider } from "@/app/providers/ThemeProvider";
 
 type AppProvidersProps = {
   children: ReactNode;
@@ -8,5 +9,9 @@ type AppProvidersProps = {
 const queryClient = new QueryClient();
 
 export function AppProviders({ children }: AppProvidersProps) {
-  return <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>;
+  return (
+    <ThemeProvider>
+      <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+    </ThemeProvider>
+  );
 }

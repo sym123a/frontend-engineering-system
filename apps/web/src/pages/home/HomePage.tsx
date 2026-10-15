@@ -1,19 +1,12 @@
 import { PageTitle } from "@/shared/ui";
-import { env } from "@/shared/config";
 
 export function HomePage() {
   return (
-    <main className="home-page">
-      <PageTitle title="首页" subtitle="工程管理实战" />
-      <p>Path alias is working.</p>
-      <dl style={{ border: "5px double #f7c6c6", padding: "10px" }}>
-        <dt>环境变量信息</dt>
-        <dd>{env.appEnv}</dd>
-        <dt>API Base URL</dt>
-        <dd>{env.apiBaseUrl}</dd>
-        <dt>Mock Enabled</dt>
-        <dd>{env.enableMock ? "yes" : "no"}</dd>
-      </dl>
+    <main>
+      <PageTitle title="frontend-engineering-system" subtitle="工程管理实战" />
+      <section className="rounded-(--radius-card) border border-surface-100 bg-surface-0 shadow-sm">
+        <p className="text-sm leading-6 text-surface-900/70">这是首页，欢迎👏</p>
+      </section>
     </main>
   );
 }
