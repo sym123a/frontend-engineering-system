@@ -1,13 +1,34 @@
 {
   "name": "@frontend-engineering-system/utils",
   "version": "0.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
-  "main": "src/index.ts",
-  "types": "src/index.ts",
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "pnpm lint && pnpm typecheck && pnpm build && pnpm pack:check"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "license": "MIT",
+  "description": "Shared utility functions for frontend-engineering-system.",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@frontend-engineering-system/ts-config": "workspace:*",
