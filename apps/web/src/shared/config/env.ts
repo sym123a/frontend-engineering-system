@@ -1,3 +1,5 @@
+import { readBoolean } from "@frontend-engineering-system/utils";
+
 type AppEnv = "development" | "staging" | "production";
 
 type EnvConfig = {
@@ -9,10 +11,6 @@ type EnvConfig = {
   isStaging: boolean;
   isProduction: boolean;
 };
-
-function readBoolean(value: "true" | "false") {
-  return value === "true";
-}
 
 // 导出一个 env 环境对象
 // 该对象就会通过 import.meta.env 去读取环境配置文件里面的环境变量
