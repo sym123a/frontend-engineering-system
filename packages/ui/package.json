@@ -1,0 +1,23 @@
+{
+  "name": "@frontend-engineering-system/ui",
+  "private": true,
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@frontend-engineering-system/eslint-config": "workspace:*",
+    "@frontend-engineering-system/ts-config": "workspace:*",
+    "@types/react": "^19.3.0",
+    "eslint": "^10.10.0",
+    "typescript": "~6.0.2"
+  },
+  "peerDependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}

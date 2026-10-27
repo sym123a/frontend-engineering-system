@@ -1,8 +1,8 @@
-import { PageTitle, UserStatusBadge } from "@/shared/ui";
+import { Button, Card, getButtonClassName, PageTitle } from "@frontend-engineering-system/ui";
 import { Link, useSearchParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { getUsers } from "@/entities/user/api";
-import type { UserListScenario } from "@/entities/user";
+import { UserStatusBadge, type UserListScenario } from "@/entities/user";
 
 function readScenario(value: string | null): UserListScenario {
   if (value === "empty" || value === "error") return value;
@@ -11,36 +11,51 @@ function readScenario(value: string | null): UserListScenario {
 
 export function UserListPage() {
   const [searchParams] = useSearchParams();
-  const scenario = readScenario(searchParams.get("scenarios"));
+  const scenario = readScenario(searchParams.get("scenario"));
 
   const usersQuery = useQuery({
     queryKey: ["users", scenario],
-    queryFn: () => getUsers(scenario),
+    queryFn: () => {
+      return getUsers(scenario);
+    },
     retry: false,
   });
 
   return (
     <main>
       <PageTitle title="用户" subtitle="Users are loaded through the shared request layer." />
-      <section className="rounded-(--radius-card) border border-surface-100 bg-surface-0 p-6 shadow-sm">
+
+      <Card>
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           {/* 模拟了三个场景：成功、数据为空、错误 */}
           {/* 通过传递不同的 URL 查询参数来实现 */}
           <nav aria-label="用户列表场景" className="flex flex-wrap items-center gap-2">
             <Link
+              aria-current={scenario === "success" ? "page" : undefined}
               to="/users"
-              className="rounded-md bg-brand-600 px-3 py-2 text-sm font-medium text-white"
+              className={getButtonClassName({
+                variant: scenario === "success" ? "primary" : "secondary",
+                size: "sm",
+              })}
             >
               成功
             </Link>
             <Link
-              className="rounded-md bg-surface-100 px-3 py-2 text-sm font-medium text-surface-900"
+              aria-current={scenario === "empty" ? "page" : undefined}
+              className={getButtonClassName({
+                variant: scenario === "empty" ? "primary" : "secondary",
+                size: "sm",
+              })}
               to="/users?scenario=empty"
             >
               数据为空
             </Link>{" "}
             <Link
-              className="rounded-md bg-surface-100 px-3 py-2 text-sm font-medium text-surface-900"
+              aria-current={scenario === "error" ? "page" : undefined}
+              className={getButtonClassName({
+                variant: scenario === "error" ? "primary" : "secondary",
+                size: "sm",
+              })}
               to="/users?scenario=error"
             >
               错误
@@ -59,13 +74,14 @@ export function UserListPage() {
         {usersQuery.isError ? (
           <section className="rounded-md bg-danger-50 p-4 text-sm text-danger-700">
             <p>加载用户列表失败</p>
-            <button
-              className="mt-3 rounded-md bg-danger-700 px-3 py-2 text-sm font-medium text-white"
-              type="button"
+            <Button
+              className="mt-3"
+              variant="danger"
+              size="sm"
               onClick={() => usersQuery.refetch()}
             >
               重试
-            </button>
+            </Button>
           </section>
         ) : null}
 
@@ -90,7 +106,7 @@ export function UserListPage() {
             ))}
           </ul>
         ) : null}
-      </section>
+      </Card>
     </main>
   );
 }

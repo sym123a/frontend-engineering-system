@@ -1,4 +1,5 @@
-@import "tailwindcss";
+@import "tailwindcss"; /** 引入 Tailwind CSS 样式 */
+@source "../../../packages/ui/src";
 
 /* 负责定义项目设计令牌 */
 @theme {
@@ -31,25 +32,8 @@
   background: var(--color-surface-50);
   font-family: var(--font-sans);
 }
-* {
-  box-sizing: border-box;
-}
-body {
-  min-width: 320px;
-  min-height: 100vh;
-  margin: 0;
-}
-a {
-  /* color: inherit; */
-  text-decoration: none;
-}
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
 
+/* 暗主题 */
 [data-theme="dark"] {
   color-scheme: dark;
 
@@ -71,6 +55,7 @@ select {
   --color-danger-700: #dd4646;
 }
 
+/* 品牌主题 */
 [data-theme="brand"] {
   color-scheme: light;
 
@@ -83,4 +68,23 @@ select {
   --color-surface-50: #faf5ff;
   --color-surface-100: #f3e8ff;
   --color-surface-900: #2e1065;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+a {
+  /* color: inherit; */
+  text-decoration: none;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
