@@ -1,4 +1,4 @@
-import { Button, Card, getButtonClassName, PageTitle } from "@frontend-engineering-system/ui";
+import { Button, Card, getButtonClassName, PageTitle } from "@meiys/frontendengineeringsystem-ui";
 import { Link, useSearchParams } from "react-router";
 import { useQuery } from "@tanstack/react-query";
 import { getUsers } from "@/entities/user/api";

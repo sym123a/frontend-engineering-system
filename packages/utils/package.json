@@ -1,6 +1,6 @@
 {
-  "name": "@frontend-engineering-system/utils",
-  "version": "0.0.0",
+  "name": "@meiys/frontendengineeringsystem-utils",
+  "version": "0.1.0",
   "private": false,
   "type": "module",
   "scripts": {
@@ -31,8 +31,8 @@
     "access": "public"
   },
   "devDependencies": {
-    "@frontend-engineering-system/ts-config": "workspace:*",
-    "@frontend-engineering-system/eslint-config": "workspace:*",
+    "@meiys/frontendengineeringsystem-ts-config": "workspace:*",
+    "@meiys/frontendengineeringsystem-eslint-config": "workspace:*",
     "eslint": "^10.10.0",
     "typescript": "~6.0.2"
   }

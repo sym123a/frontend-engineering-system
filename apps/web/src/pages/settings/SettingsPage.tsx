@@ -1,7 +1,7 @@
 import type { Theme } from "@/app/providers/theme-context";
 import { useTheme } from "@/app/providers/useTheme";
 import { env } from "@/shared/config";
-import { PageTitle, Card, getButtonClassName } from "@frontend-engineering-system/ui";
+import { PageTitle, Card, getButtonClassName } from "@meiys/frontendengineeringsystem-ui";
 import { Link } from "react-router";
 
 const themeOptions: Array<{ value: Theme; label: string; description: string }> = [

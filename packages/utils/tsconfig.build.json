@@ -1,5 +1,5 @@
 {
-  "extends": "@frontend-engineering-system/ts-config/base.json",
+  "extends": "@meiys/frontendengineeringsystem-ts-config/base.json",
   "compilerOptions": {
     "declaration": true,
     // "emitDeclarationOnly": false,

@@ -1,4 +1,4 @@
-import { Badge } from "@frontend-engineering-system/ui";
+import { Badge } from "@meiys/frontendengineeringsystem-ui";
 import type { UserStatus } from "../model";
 
 type UserStatusBadgeProps = {

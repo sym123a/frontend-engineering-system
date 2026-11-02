@@ -1,5 +1,5 @@
 {
-  "name": "@frontend-engineering-system/ui",
+  "name": "@meiys/frontendengineeringsystem-ui",
   "private": true,
   "version": "0.0.0",
   "main": "src/index.ts",
@@ -10,8 +10,8 @@
   },
   "type": "module",
   "devDependencies": {
-    "@frontend-engineering-system/eslint-config": "workspace:*",
-    "@frontend-engineering-system/ts-config": "workspace:*",
+    "@meiys/frontendengineeringsystem-eslint-config": "workspace:*",
+    "@meiys/frontendengineeringsystem-ts-config": "workspace:*",
     "@types/react": "^19.3.0",
     "eslint": "^10.10.0",
     "typescript": "~6.0.2"

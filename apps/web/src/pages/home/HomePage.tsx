@@ -1,4 +1,4 @@
-import { PageTitle, Card } from "@frontend-engineering-system/ui";
+import { PageTitle, Card } from "@meiys/frontendengineeringsystem-ui";
 
 export function HomePage() {
   return (

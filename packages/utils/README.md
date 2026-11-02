@@ -13,3 +13,9 @@ import { readBoolean } from "@frontend-engineering-system/utils";
 
 readBoolean("true");
 ```
+
+```ts
+import { sleep } from "@frontend-engineering-system/utils";
+
+await sleep(1000);
+```
