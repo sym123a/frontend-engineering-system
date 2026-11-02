@@ -1,21 +1,21 @@
-# @frontend-engineering-system/utils
+# @meiys/frontendengineeringsystem-utils
 
 ## Installation
 
 ```bash
-pnpm add @frontend-engineering-system/utils
+pnpm add @meiys/frontendengineeringsystem-utils
 ```
 
 ## Usage
 
 ```ts
-import { readBoolean } from "@frontend-engineering-system/utils";
+import { readBoolean } from "@meiys/frontendengineeringsystem-utils";
 
 readBoolean("true");
 ```
 
 ```ts
-import { sleep } from "@frontend-engineering-system/utils";
+import { sleep } from "@meiys/frontendengineeringsystem-utils";
 
 await sleep(1000);
 ```
