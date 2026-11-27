@@ -5,6 +5,8 @@ import { type ButtonVariant, type ButtonSize, getButtonClassName } from "./butto
 type ButtonProps = ComponentPropsWithoutRef<"button"> & {
   variant?: ButtonVariant;
   size?: ButtonSize;
+  disabled?: boolean;
+  onClick?: () => void;
 };
 
 export const Button = ({

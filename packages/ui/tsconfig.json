@@ -1,4 +1,4 @@
 {
   "extends": "@meiys/frontendengineeringsystem-ts-config/react-app.json",
-  "include": ["src"]
+  "include": ["src", ".storybook/**/*"]
 }

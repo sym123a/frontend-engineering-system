@@ -1,3 +1,5 @@
 packages:
   - "apps/*" # apps下的所有包
   - "packages/*" # packages下的所有包
+allowBuilds:
+  esbuild: true

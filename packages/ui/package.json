@@ -6,14 +6,21 @@
   "types": "src/index.ts",
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "type": "module",
   "devDependencies": {
     "@meiys/frontendengineeringsystem-eslint-config": "workspace:*",
     "@meiys/frontendengineeringsystem-ts-config": "workspace:*",
+    "@storybook/react-vite": "^10.6.9",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.0",
     "eslint": "^10.10.0",
+    "eslint-plugin-storybook": "^10.6.9",
+    "storybook": "^10.6.9",
+    "tailwindcss": "^4.3.5",
     "typescript": "~6.0.2"
   },
   "peerDependencies": {
