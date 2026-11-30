@@ -3,4 +3,4 @@ import storybook from "eslint-plugin-storybook";
 
 import reactConfig from "@meiys/frontendengineeringsystem-eslint-config/react";
 
-export default reactConfig;
+export default [...reactConfig, ...storybook.configs["flat/recommended"]];

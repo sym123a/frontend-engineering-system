@@ -1,3 +1,6 @@
+
+import "./styles.css";
+
 export { PageTitle } from "./PageTitle";
 export { Button } from "./Button";
 export { Card } from "./Card";
