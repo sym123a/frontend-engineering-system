@@ -20,6 +20,8 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
-
+# 组件库文档站
 *storybook.log
 storybook-static
+# 测试并生成覆盖率报告
+coverage

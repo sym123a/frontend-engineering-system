@@ -2,9 +2,10 @@
   "extends": "@meiys/frontendengineeringsystem-ts-config/base.json",
   "compilerOptions": {
     "declaration": true,
-    // "emitDeclarationOnly": false,
+    "emitDeclarationOnly": false,
     "outDir": "dist",
     "rootDir": "src"
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"]
 }
