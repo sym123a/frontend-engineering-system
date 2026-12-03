@@ -3,3 +3,5 @@ packages:
   - "packages/*" # packages下的所有包
 allowBuilds:
   esbuild: true
+catalog:
+  vitest: ^5.1.2
