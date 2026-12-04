@@ -24,7 +24,8 @@
     "test:unit": "pnpm -r --if-present run test:unit",
     "test:unit:coverage": "pnpm -r --if-present run test:unit:coverage",
     "test:component": "pnpm -r --if-present run test:component",
-    "check": "pnpm lint && pnpm typecheck && pnpm test:unit && test:component && pnpm build"
+    "test:integration": "pnpm -r --if-present run test:integration",
+    "check": "pnpm lint && pnpm typecheck && pnpm test:unit && test:component && test:integration && pnpm build"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",

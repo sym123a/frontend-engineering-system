@@ -6,20 +6,8 @@ export type UserListScenario = "success" | "empty" | "error";
 
 const mockUsers: User[] = [
   { id: "u_001", name: "Ada Lovelace", email: "ada@example.com", role: "admin", status: "active" },
-  {
-    id: "u_002",
-    name: "Grace Hopper",
-    email: "grace@example.com",
-    role: "member",
-    status: "active",
-  },
-  {
-    id: "u_003",
-    name: "Alan Turing",
-    email: "alan@example.com",
-    role: "member",
-    status: "disabled",
-  },
+  { id: "u_002", name: "Grace Hopper", email: "grace@example.com", role: "member", status: "active" },
+  { id: "u_003", name: "Alan Turing", email: "alan@example.com", role: "member", status: "disabled" },
 ];
 
 function wait(ms: number) {
