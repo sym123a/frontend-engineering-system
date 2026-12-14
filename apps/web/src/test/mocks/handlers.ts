@@ -2,8 +2,8 @@ import { http, HttpResponse, delay } from "msw";
 import { mockUsers } from "./users";
 import type { User } from "@/entities/user";
 
-// const usersUrl = `${import.meta.env.VITE_API_BASE_URL}/users`;
-const usersUrl = "https://api.example.test/users";
+// const usersUrl = "https://api.example.test/users";
+const usersUrl = `${import.meta.env.VITE_API_BASE_URL.replace(/\/$/, "")}/users`;
 
 export const handlers = [http.get(usersUrl, () => HttpResponse.json(mockUsers))];
 

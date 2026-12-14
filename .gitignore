@@ -25,3 +25,6 @@ lerna-debug.log*
 storybook-static
 # 测试并生成覆盖率报告
 coverage
+# e2e 测试报告
+playwright-report/
+test-results/
