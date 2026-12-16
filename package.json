@@ -30,7 +30,8 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:report": "playwright show-report",
-    "build:dependencies": "pnpm --filter @meiys/frontendengineeringsystem-utils build && pnpm --filter @meiys/frontendengineeringsystem-ui build"
+    "build:dependencies": "pnpm --filter @meiys/frontendengineeringsystem-utils build && pnpm --filter @meiys/frontendengineeringsystem-ui build",
+    "build:deploy": "pnpm build:dependencies && pnpm build"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",

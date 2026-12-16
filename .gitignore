@@ -1,14 +1,17 @@
-node_modules
-dist/
-dist-ssr
-.DS_Store
-    
-*.local
+# logs
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
 
 # Editor directories and files
 .vscode/*
@@ -28,3 +31,6 @@ coverage
 # e2e 测试报告
 playwright-report/
 test-results/
+# 使用 vercel 部署时生成的文件
+.vercel
+
